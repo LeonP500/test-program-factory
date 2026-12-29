@@ -1,0 +1,4 @@
+test_num,test_name,lower,upper,unit,hard_bin
+100,vdd_core_leakage,0,45,mA,5
+200,serdes_eye_height,28,120,mV,7
+300,switch_core_temp,10,95,C,8
